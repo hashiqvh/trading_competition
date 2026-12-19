@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WinProFX Competition — Trade. Compete. Win.</title>
+<meta name="description" content="Join the WinProFX $10,000 trading championship. Trade on MT5, climb the live ROI leaderboard and win a share of the prize pool." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+<link rel="icon" href="https://winprofx.com/assets/logo-DMyaJWmi.png" />
+<link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-signin" viewBox="0 0 32 32"><rect fill="currentColor" fill-opacity=".18" x="4" y="7" width="24" height="18" rx="4"/><circle cx="12" cy="14" r="3"/><path d="M7.5 21c.8-2.2 2.5-3.3 4.5-3.3s3.7 1.1 4.5 3.3"/><path d="M20 13h5M20 17h3.5"/></symbol><symbol id="i-lock" viewBox="0 0 32 32"><rect fill="currentColor" fill-opacity=".18" x="7" y="14" width="18" height="13" rx="3.5"/><path d="M11 14v-3.5a5 5 0 0 1 10 0V14"/><path d="M16 19.5v3"/></symbol><symbol id="i-candles" viewBox="0 0 32 32"><path d="M8 6v4M8 20v5M16 4v5M16 17v6M24 9v3M24 22v4"/><rect fill="currentColor" fill-opacity=".18" x="5.5" y="10" width="5" height="10" rx="1.2"/><rect fill="currentColor" fill-opacity=".18" x="13.5" y="9" width="5" height="8" rx="1.2"/><rect fill="currentColor" fill-opacity=".18" x="21.5" y="12" width="5" height="10" rx="1.2"/></symbol><symbol id="i-podium" viewBox="0 0 32 32"><rect fill="currentColor" fill-opacity=".18" x="4" y="18" width="7" height="9" rx="1.5"/><rect fill="currentColor" fill-opacity=".18" x="12.5" y="12" width="7" height="15" rx="1.5"/><rect fill="currentColor" fill-opacity=".18" x="21" y="16" width="7" height="11" rx="1.5"/><path d="m16 3 1.1 2.3 2.5.3-1.8 1.8.4 2.5L16 8.7l-2.2 1.2.4-2.5-1.8-1.8 2.5-.3z"/></symbol><symbol id="i-percent" viewBox="0 0 32 32"><circle fill="currentColor" fill-opacity=".18" cx="16" cy="16" r="12"/><path d="M11 21 21 11"/><circle cx="11.5" cy="11.5" r="2"/><circle cx="20.5" cy="20.5" r="2"/></symbol><symbol id="i-coins" viewBox="0 0 32 32"><ellipse fill="currentColor" fill-opacity=".18" cx="16" cy="9" rx="9" ry="4"/><path d="M7 9v7c0 2.2 4 4 9 4s9-1.8 9-4V9"/><path d="M7 16v7c0 2.2 4 4 9 4s9-1.8 9-4v-7"/></symbol><symbol id="i-swap" viewBox="0 0 32 32"><rect fill="currentColor" fill-opacity=".18" x="4" y="5" width="13" height="9" rx="2.5"/><rect fill="currentColor" fill-opacity=".18" x="15" y="18" width="13" height="9" rx="2.5"/><path d="M21 8h3a3 3 0 0 1 3 3v3"/><path d="m24.5 11.5 2.5 2.5 2.5-2.5"/><path d="M11 24H8a3 3 0 0 1-3-3v-3"/><path d="m2.5 20.5 2.5-2.5 2.5 2.5"/></symbol><symbol id="i-clock" viewBox="0 0 32 32"><circle fill="currentColor" fill-opacity=".18" cx="16" cy="16" r="11.5"/><path d="M16 9.5V16l4 2.5"/><path d="M16 4.5V6M16 26v1.5M4.5 16H6M26 16h1.5"/></symbol><symbol id="i-trophy" viewBox="0 0 32 32"><path fill="currentColor" fill-opacity=".18" d="M10 5h12v8a6 6 0 0 1-12 0z"/><path d="M10 8H6.5a1 1 0 0 0-1 1c0 3 2 5 4.5 5.5M22 8h3.5a1 1 0 0 1 1 1c0 3-2 5-4.5 5.5"/><path d="M16 19v4M11 27h10M12.5 23h7"/></symbol><symbol id="i-medal" viewBox="0 0 32 32"><path d="m11 4 5 8 5-8"/><circle fill="currentColor" fill-opacity=".18" cx="16" cy="19" r="8"/><path d="m16 15.5 1.1 2.2 2.4.3-1.7 1.7.4 2.4-2.2-1.1-2.2 1.1.4-2.4-1.7-1.7 2.4-.3z"/></symbol><symbol id="i-trend" viewBox="0 0 32 32"><path fill="currentColor" fill-opacity=".18" stroke="none" d="M4 26v-8l7-6 6 5L28 6v20z"/><path d="m4 18 7-6 6 5L28 6"/><path d="M22 6h6v6"/></symbol><symbol id="i-shield" viewBox="0 0 32 32"><path fill="currentColor" fill-opacity=".18" d="M16 4 6 8v7c0 6 4.3 10.5 10 13 5.7-2.5 10-7 10-13V8z"/><path d="m12 16 3 3 5.5-6"/></symbol><symbol id="i-info" viewBox="0 0 32 32"><circle fill="currentColor" fill-opacity=".18" cx="16" cy="16" r="12"/><path d="M16 21v-6M16 11h.01"/></symbol><symbol id="i-eyeoff" viewBox="0 0 32 32"><rect fill="currentColor" fill-opacity=".18" x="7" y="14" width="18" height="13" rx="3.5"/><path d="M11 14v-3.5a5 5 0 0 1 10 0V14"/></symbol></svg>
+<!-- Metallic icons for prizes and rules -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ice" x2=".6" y2="1">
+      <stop stop-color="#fff"/><stop offset=".34" stop-color="#89faff"/><stop offset=".68" stop-color="#16cde9"/><stop offset="1" stop-color="#0582b1"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#03688a"/><stop offset=".18" stop-color="#1dcde0"/><stop offset=".39" stop-color="#087791"/><stop offset=".76" stop-color="#012d4e"/><stop offset="1" stop-color="#09a6cb"/>
+    </linearGradient>
+    <linearGradient id="dial" x2=".5" y2="1">
+      <stop stop-color="#087f99"/><stop offset=".55" stop-color="#082f49"/><stop offset="1" stop-color="#071728"/>
+    </linearGradient>
+    <linearGradient id="goldMetal">
+      <stop stop-color="#a74b06"/><stop offset=".13" stop-color="#ffb72c"/><stop offset=".27" stop-color="#fff8bd"/><stop offset=".48" stop-color="#ffce49"/><stop offset=".74" stop-color="#d97805"/><stop offset=".94" stop-color="#ffda63"/><stop offset="1" stop-color="#a94b00"/>
+    </linearGradient>
+    <linearGradient id="sun" x2=".45" y2="1">
+      <stop stop-color="#fffde1"/><stop offset=".52" stop-color="#ffdb58"/><stop offset="1" stop-color="#f68d09"/>
+    </linearGradient>
+    <path id="awardStar" d="M0-12 3.6-4.5 12-3 6 3 7.4 11 0 7 -7.4 11 -6 3 -12-3 -3.6-4.5Z"/>
+    <g id="coinLayer">
+      <path d="M5 21v9a23 9 0 0 0 46 0v-9" fill="url(#edge)" stroke="#003852"/>
+      <ellipse cx="28" cy="21" rx="23" ry="9" fill="url(#ice)" stroke="#b2ffff"/>
+      <ellipse cx="28" cy="21" rx="17" ry="6" fill="url(#edge)"/>
+    </g>
+    <g id="roundFace">
+      <circle cx="35" cy="35" r="26" fill="url(#edge)"/>
+      <circle cx="30" cy="31" r="26" fill="url(#ice)" stroke="#b1faff"/>
+      <circle cx="30" cy="31" r="21.5" fill="url(#dial)" stroke="#007495" stroke-width="2"/>
+    </g>
+  </defs>
+  <symbol id="metal-coins" viewBox="0 0 64 64">
+    <use href="#coinLayer" y="17"/><use href="#coinLayer" y="7"/><use href="#coinLayer" y="-3"/>
+    <g transform="translate(43 41) rotate(16) scale(.89 1)">
+      <circle cx="3" cy="1" r="19" fill="url(#goldMetal)"/>
+      <circle r="19" fill="url(#sun)" stroke="#fff1a2"/>
+      <circle r="15" fill="#e68a05" stroke="#b96b00"/>
+      <path d="M5-7H-2C-10-7-10 0 0 0S9 7 2 7H-6M0-11V11" stroke="#fff9be" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    </g>
+  </symbol>
+  <symbol id="metal-medal" viewBox="0 0 64 64">
+    <path d="M35 34 48 4H33L22 27Z" fill="url(#edge)"/>
+    <path d="M23 34 6 4H23L39 32Z" fill="url(#ice)"/>
+    <path d="M13 4 26 27" stroke="#efffff" stroke-width="3"/>
+    <circle cx="35" cy="42" r="20" fill="url(#goldMetal)"/>
+    <circle cx="31" cy="40" r="20" fill="url(#sun)" stroke="#fff9bc"/>
+    <circle cx="31" cy="40" r="16" fill="url(#dial)" stroke="#ad5d01"/>
+    <use href="#awardStar" x="31" y="40" fill="url(#sun)"/>
+  </symbol>
+  <symbol id="metal-trend" viewBox="0 0 64 64">
+    <path d="M6 45l6-3 9 2v12l-6 4H6ZM24 36l6-3 9 2v21l-6 4h-9ZM42 26l6-3 9 2v31l-6 4h-9Z" fill="url(#edge)"/>
+    <path d="M6 45h10v15H6ZM24 36h10v24H24ZM42 26h10v34H42Z" fill="url(#ice)"/>
+    <g fill="#a45904"><path id="rise" fill="inherit" d="M4 30 23 11 33 19 45 8 38 2H60V23L54 17 34 34 23 26 11 38Z" transform="translate(0 3)"/>
+    </g><use href="#rise" y="-3" style="fill:url(#sun)"/>
+  </symbol>
+  <symbol id="metal-percent" viewBox="0 0 64 64">
+    <use href="#roundFace"/>
+    <g fill="none" stroke="url(#ice)" stroke-width="5">
+      <circle cx="23" cy="23" r="4.5"/><circle cx="37" cy="39" r="4.5"/>
+      <path d="M20 42 40 20" stroke-linecap="round"/>
+    </g>
+  </symbol>
+  <symbol id="metal-clock" viewBox="0 0 64 64">
+    <use href="#roundFace"/>
+    <path d="M13 31h3M44 31h3M30 45v3" stroke="#72dce6" stroke-width="3"/>
+    <path d="M30 15V31L39 36" stroke="#e7ffff" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="30" cy="31" r="4" fill="url(#sun)"/>
+  </symbol>
+  <symbol id="metal-swap" viewBox="0 0 64 64">
+    <g id="switchArrow" stroke-linejoin="round" stroke-width="2">
+      <path d="M5 29V18H39V8L59 23V28L39 42V33H5Z" fill="url(#edge)" stroke="#076383"/>
+      <path d="M5 27V16H39V6L59 21 39 36V27Z" fill="url(#ice)" stroke="#87f6ff"/>
+    </g>
+    <use href="#switchArrow" transform="rotate(180 32 33) translate(0 -2)"/>
+  </symbol>
+  <symbol id="metal-cup" viewBox="0 0 64 64">
+    <path d="M18 12H5Q4 31 24 32M46 12H59Q60 31 40 32" fill="none" stroke="url(#sun)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M28 36H36Q34 47 44 49V54H20V49Q30 47 28 36" fill="url(#goldMetal)"/>
+    <path d="M14 7H50Q50 39 32 40Q14 39 14 7" fill="url(#goldMetal)"/>
+    <ellipse cx="32" cy="7" rx="18" ry="3" fill="#974606" stroke="#ffed99" stroke-width="2"/>
+    <use href="#awardStar" transform="translate(32 23) scale(.72)" fill="#b86100" stroke="#fff2a0"/>
+    <rect x="16" y="51" width="32" height="10" rx="2" fill="#21180e" stroke="#bd7721"/>
+    <rect x="22" y="53" width="20" height="6" rx="1" fill="url(#goldMetal)"/>
+  </symbol>
+</svg>
+
+<header class="nav">
+  <a href="#" class="brand"><img src="https://winprofx.com/assets/logo-DMyaJWmi.png" alt="WinProFX" width="113" height="46" /><span class="brand-bar"></span><span class="brand-tag">Competition</span></a>
+  <nav class="nav-links">
+    <a href="#how-it-works">How it works</a>
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#prizes">Prizes</a>
+    <a href="#rules">Rules</a>
+    <button class="btn btn-primary btn-sm" data-join>Join</button>
+  </nav>
+  <button class="menu-btn" aria-label="Open menu" id="menuBtn">
+    <svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="overview" class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-atmo"></div>
+      <svg class="candles" viewBox="0 0 900 420" preserveAspectRatio="none" id="candles"></svg>
+      <div class="horizon"></div>
+      <div class="trophy"><svg class="trophy-svg" viewBox="0 0 520 600" aria-hidden="true">
+  <defs>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#05333D"/><stop offset=".14" stop-color="#1BB9D2"/><stop offset=".27" stop-color="#EAFDFF"/>
+      <stop offset=".4" stop-color="#3FDDF3"/><stop offset=".66" stop-color="#0A7285"/><stop offset=".86" stop-color="#66E7F7"/><stop offset="1" stop-color="#053641"/>
+    </linearGradient>
+    <linearGradient id="metalV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
+    <linearGradient id="rock" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1B2026"/><stop offset="1" stop-color="#030405"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".42" r=".5"><stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset=".55" stop-color="#22D3EE" stop-opacity=".12"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ray" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#BFF6FF" stop-opacity="0"/><stop offset=".35" stop-color="#BFF6FF" stop-opacity=".2"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="bloom" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <ellipse cx="260" cy="250" rx="260" ry="250" fill="url(#halo)"/>
+  <g opacity=".8" filter="url(#bloom)"><polygon points="300,0 360,0 300,330 240,330" fill="url(#ray)"/><polygon points="150,0 190,0 250,300 215,300" fill="url(#ray)" opacity=".6"/><polygon points="420,0 450,0 330,300 305,300" fill="url(#ray)" opacity=".5"/></g>
+  <!-- handles -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M154 122 C84 112 62 158 80 204 C94 240 138 262 180 252" stroke="#04222A" stroke-width="24"/>
+    <path d="M366 122 C436 112 458 158 440 204 C426 240 382 262 340 252" stroke="#04222A" stroke-width="24"/>
+    <path d="M154 122 C84 112 62 158 80 204 C94 240 138 262 180 252" stroke="url(#metal)" stroke-width="16"/>
+    <path d="M366 122 C436 112 458 158 440 204 C426 240 382 262 340 252" stroke="url(#metal)" stroke-width="16"/>
+    <path d="M150 128 C96 122 80 158 92 196" stroke="#EAFDFF" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M370 128 C424 122 440 158 428 196" stroke="#EAFDFF" stroke-opacity=".35" stroke-width="3"/>
+  </g>
+  <!-- cup -->
+  <path id="cup" d="M148 92 H372 C374 190 364 256 318 296 C298 314 278 322 260 322 C242 322 222 314 202 296 C156 256 146 190 148 92 Z" fill="url(#metal)"/>
+  <path d="M148 92 H372 C374 190 364 256 318 296 C298 314 278 322 260 322 C242 322 222 314 202 296 C156 256 146 190 148 92 Z" fill="url(#metalV)"/>
+  <ellipse cx="260" cy="92" rx="112" ry="17" fill="url(#metal)"/>
+  <ellipse cx="260" cy="93" rx="100" ry="11" fill="#031A20"/>
+  <ellipse cx="260" cy="97" rx="84" ry="6" fill="#22D3EE" opacity=".25" filter="url(#soft)"/>
+  <path d="M178 118 C176 196 190 252 216 286" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="7" stroke-linecap="round" filter="url(#soft)"/>
+  <path d="M186 120 C185 190 196 240 216 272" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- star -->
+  <path d="M260 146 l13.5 28.5 31.5 4.2 -23 21.8 5.8 31 -27.8 -15.2 -27.8 15.2 5.8 -31 -23 -21.8 31.5 -4.2z" fill="#22D3EE" filter="url(#bloom)" opacity=".9"/>
+  <path d="M260 146 l13.5 28.5 31.5 4.2 -23 21.8 5.8 31 -27.8 -15.2 -27.8 15.2 5.8 -31 -23 -21.8 31.5 -4.2z" fill="#F4FEFF" stroke="#0A7285" stroke-width="1.5"/>
+  <!-- stem + base -->
+  <path d="M238 320 H282 L276 372 H244 Z" fill="url(#metal)"/>
+  <ellipse cx="260" cy="344" rx="30" ry="10" fill="url(#metal)"/><ellipse cx="260" cy="344" rx="30" ry="10" fill="url(#metalV)"/>
+  <rect x="200" y="370" width="120" height="24" rx="7" fill="url(#metal)"/><rect x="200" y="370" width="120" height="24" rx="7" fill="url(#metalV)"/>
+  <rect x="174" y="392" width="172" height="36" rx="8" fill="url(#metal)"/><rect x="174" y="392" width="172" height="36" rx="8" fill="url(#metalV)"/>
+  <rect x="226" y="401" width="68" height="18" rx="4" fill="#031A20" opacity=".75"/>
+  <text x="260" y="414.5" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#7DEBFA">2026</text>
+  <!-- plinth -->
+  <path d="M112 428 H408 L446 540 H74 Z" fill="url(#rock)"/>
+  <path d="M112 428 H408" stroke="#7DEBFA" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M112 428 L74 540 M408 428 L446 540" stroke="#22D3EE" stroke-opacity=".18"/>
+  <path d="M150 428 l-14 46 22 30 -10 36 M300 428 l18 52 -12 28 14 32 M372 428 l-8 38 20 40" fill="none" stroke="#22D3EE" stroke-opacity=".35" stroke-width="1.2"/>
+  <ellipse cx="260" cy="430" rx="120" ry="10" fill="#22D3EE" opacity=".45" filter="url(#bloom)"/>
+  <ellipse cx="260" cy="548" rx="210" ry="16" fill="#22D3EE" opacity=".22" filter="url(#bloom)"/>
+  <!-- coins -->
+  <g transform="translate(424 -214) scale(.8)" style="transform-origin:66px 318px"><g class="coin c1"><ellipse cx="66" cy="318" rx="26" ry="26" fill="url(#metal)"/><ellipse cx="66" cy="318" rx="18" ry="18" fill="none" stroke="#04222A" stroke-opacity=".5" stroke-width="2"/><path d="M58 310l4 14 4-10 4 10 4-14" fill="none" stroke="#04222A" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g class="coin c2"><ellipse cx="462" cy="300" rx="20" ry="22" fill="url(#metal)"/><ellipse cx="462" cy="300" rx="13" ry="15" fill="none" stroke="#04222A" stroke-opacity=".5" stroke-width="2"/></g>
+  <g class="coin c3"><ellipse cx="452" cy="408" rx="15" ry="13" fill="url(#metal)"/></g>
+  <!-- sparks -->
+  <g fill="#D9FBFF"><circle class="sp" cx="120" cy="70" r="2"/><circle class="sp" cx="410" cy="56" r="1.6"/><circle class="sp" cx="470" cy="170" r="2.2"/><circle class="sp" cx="48" cy="230" r="1.8"/><circle class="sp" cx="330" cy="28" r="1.4"/><circle class="sp" cx="196" cy="40" r="1.6"/><circle class="sp" cx="490" cy="360" r="1.6"/><circle class="sp" cx="30" cy="400" r="1.4"/></g>
+</svg></div>
+      <div class="hero-vignette"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="live-tag"><span class="dot"></span>LIVE NOW <span class="muted">/ WINPROFX $10,000 CHAMPIONSHIP</span></div>
+      <h1>Trade. Compete.<br /><span class="accent">Win.</span></h1>
+      <p class="lead">$10,000 in cash prizes. 45 winning spots. Make your mark.</p>
+      <p class="sub">Join the live trading competition, climb the leaderboard and win exclusive cash prizes.</p>
+      <div class="cta-row">
+        <button class="btn btn-primary" data-join>Join Competition <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+        <a class="btn btn-ghost" href="#leaderboard">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M6 20v-8M12 20V5M18 20v-9"/></svg>
+          View Leaderboard</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="pool-card">
+          <div class="pool">
+            <span class="label">Total prize pool</span>
+            <span class="pool-amount">$10,000</span>
+          </div>
+          <div class="divider-v"></div>
+          <div>
+            <span class="label">Ends in</span>
+            <div class="countdown" role="timer" id="countdown">
+              <div class="cd"><span class="cd-num" data-u="d">00</span><span class="cd-lbl">DAYS</span></div>
+              <div class="cd"><span class="cd-num" data-u="h">00</span><span class="cd-lbl">HOURS</span></div>
+              <div class="cd"><span class="cd-num" data-u="m">00</span><span class="cd-lbl">MINS</span></div>
+              <div class="cd"><span class="cd-num" data-u="s">00</span><span class="cd-lbl">SECS</span></div>
+            </div>
+          </div>
+        </div>
+        <a href="#leaderboard" class="top3-card">
+          <svg class="ico ico-xl" aria-hidden="true"><use href="#i-trophy"/></svg>
+          <div>
+            <span class="label">Current top 3</span>
+            <ol id="top3"></ol>
+          </div>
+          <span class="circle-arrow"><svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works" class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <h2>Compete in <span class="accent">four simple steps.</span></h2>
+        <p>Sign in once, lock the MT5 account you'll compete with, and trade as you normally would.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step-num">1</span><div><span class="step-ico"><svg class="ico " aria-hidden="true"><use href="#i-signin"/></svg></span><h3>Sign in with WinProFX</h3><p>Use the email on your WinProFX account. We'll send you a one-time code.</p><p class="small muted">Don't have a WinProFX account? <a href="https://winprofx.com" target="_blank" rel="noopener" class="link">Open one for free <svg class="ic ic-sm" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p></div></div>
+        <div class="step reveal"><span class="step-num">2</span><div><span class="step-ico"><svg class="ico " aria-hidden="true"><use href="#i-lock"/></svg></span><h3>Join and lock your account</h3><p>Pick a public name and the MT5 account you'll compete with. Your return counts from the moment you lock it.</p></div></div>
+        <div class="step reveal"><span class="step-num">3</span><div><span class="step-ico"><svg class="ico " aria-hidden="true"><use href="#i-candles"/></svg></span><h3>Trade as usual</h3><p>Ranking is by return, not account size, so every balance competes on the same board.</p></div></div>
+        <div class="step reveal"><span class="step-num">4</span><div><span class="step-ico"><svg class="ico " aria-hidden="true"><use href="#i-podium"/></svg></span><h3>Climb the leaderboard</h3><p>The board re-ranks everyone at fixed times. Top places when the competition ends share the prize pool.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD -->
+  <section id="leaderboard" class="section glow-top">
+    <div class="container">
+      <div class="sec-head reveal">
+        <h2>Global <span class="accent">leaderboard.</span></h2>
+        <p>Every participant, ranked by return on investment. The board updates on a fixed schedule.</p>
+      </div>
+      <div class="board reveal">
+        <div class="board-top">
+          <span><svg class="ic ic-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Next update in <b id="nextUpdate">--</b></span>
+          <span class="muted" id="lastUpdated"></span>
+        </div>
+        <label class="search">
+          <svg class="ic ic-sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="search" placeholder="Search a trader" />
+        </label>
+        <div class="row head"><span>RANK</span><span>TRADER</span><span class="r">ROI</span><span class="r">PRIZE</span></div>
+        <div id="rows"></div>
+        <div class="pager" id="pager"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIZES -->
+  <section id="prizes" class="section glow-top">
+    <div class="container">
+      <div class="sec-head reveal">
+        <h2>Prizes up <span class="accent">for grabs.</span></h2>
+        <p>The top 45 traders by return on investment when the board locks share the prize pool.</p>
+      </div>
+      <div class="prize-stats reveal">
+        <div><svg class="metal-icon" aria-hidden="true"><use href="#metal-coins"/></svg><div><b>$10,000</b><small>Prize pool</small></div></div>
+        <div><svg class="metal-icon" aria-hidden="true"><use href="#metal-medal"/></svg><div><b>45</b><small>Paid places</small></div></div>
+        <div><svg class="metal-icon" aria-hidden="true"><use href="#metal-trend"/></svg><div><b>ROI</b><small>Ranked by</small></div></div>
+      </div>
+      <div class="podium reveal">
+        <div class="pod silver"><span class="medal">2</span><small>2nd place</small><b>$1,200</b></div>
+        <div class="pod gold"><svg class="metal-icon" aria-hidden="true"><use href="#metal-cup"/></svg><span class="medal">1</span><small>1st place</small><b>$2,000</b></div>
+        <div class="pod bronze"><span class="medal">3</span><small>3rd place</small><b>$1,000</b></div>
+      </div>
+      <div class="prize-grid reveal" id="prizeGrid"></div>
+      <p class="note"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-shield"/></svg> Every winning account is reviewed for rule breaches before prizes are confirmed.</p>
+
+      <div class="partner-card reveal">
+        <div>
+          <span class="partner-eyebrow">OFFICIAL BROKER</span>
+          <div class="partner-line">Powered by <img src="https://winprofx.com/assets/logo-DMyaJWmi.png" alt="WinProFX" height="40" /></div>
+          <p>The competition runs on WinProFX MT5 accounts. Every ranking is calculated from account data reported directly, so the board reflects real trading on real accounts.</p>
+        </div>
+        <a href="https://winprofx.com" target="_blank" rel="noopener" class="btn btn-primary">Open a WinProFX account <svg class="ic ic-sm" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" class="section glow-top">
+    <div class="container">
+      <div class="sec-head reveal">
+        <h2>Essentials <span class="accent">to know.</span></h2>
+        <p>The rules every participant competes under, the same for everyone.</p>
+      </div>
+      <div class="rules">
+        <div class="rule reveal"><svg class="metal-icon" aria-hidden="true"><use href="#metal-percent"/></svg><h3>Ranked by return</h3><p>Your profit as a share of your starting balance. Deposits and withdrawals never count as profit, so every account size competes on the same board.</p></div>
+        <div class="rule reveal"><svg class="metal-icon" aria-hidden="true"><use href="#metal-coins"/></svg><h3>$100 minimum balance</h3><p>The account you lock needs at least $100 in it, and closed trades after you lock it, to appear on the leaderboard.</p></div>
+        <div class="rule reveal"><svg class="metal-icon" aria-hidden="true"><use href="#metal-swap"/></svg><h3>Up to 5 account changes</h3><p>You can switch the MT5 account you compete with. Each switch restarts your return from zero on the new account.</p></div>
+        <div class="rule reveal"><svg class="metal-icon" aria-hidden="true"><use href="#metal-clock"/></svg><h3>Updated every 12 hours</h3><p>Everyone is re-ranked at the same scheduled times. The board locks when the competition ends.</p></div>
+      </div>
+      <div class="ranking-box reveal">
+        <h3>How ranking works</h3>
+        <p>Every participant is ranked by an automated ranking system, using account data reported directly by WinProFX, including trades, deposits, withdrawals and overall account activity. Positions are calculated from this data alone, and there is no way to set or change a participant's rank by hand.</p>
+        <p>The leaderboard is recalculated for everyone at the same scheduled times, and the time of the next update is always shown. When the competition ends, the final update runs and the leaderboard is locked. Every winning account is then reviewed for rule breaches, such as multiple accounts or wash trading, before prizes are confirmed.</p>
+        <a href="#" class="link terms-link">Read the full competition terms &amp; conditions <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+
+      <h2 class="faq-title reveal">Frequently asked questions</h2>
+      <div class="faq reveal">
+        <details><summary>Who can take part?</summary><p>Anyone with a verified WinProFX MT5 account and at least $100 balance can join.</p></details>
+        <details><summary>How is my return calculated?</summary><p>Return = profit ÷ starting balance. Deposits and withdrawals are excluded, so account size doesn't matter.</p></details>
+        <details><summary>What do other traders see about me?</summary><p>Only your chosen public name, your rank and your return. Balance, email and MT5 login stay private.</p></details>
+        <details><summary>When is the leaderboard updated?</summary><p>Every 12 hours at fixed times. The countdown above the board shows the next update.</p></details>
+        <details><summary>How are winners confirmed?</summary><p>After the final lock, each winning account is reviewed for rule breaches before prizes are paid.</p></details>
+      </div>
+
+      <div class="disclaimers reveal">
+        <p><svg class="ico ico-sm" aria-hidden="true"><use href="#i-info"/></svg><span>Trading forex, metals and CFDs carries a high risk of loss. Don't take bigger risks than you normally would to climb the board, and never trade with money you can't afford to lose.</span></p>
+        <p><svg class="ico ico-sm" aria-hidden="true"><use href="#i-shield"/></svg><span>WinProFX Competition is a promotional competition and is not investment advice or fund management.</span></p>
+        <p><svg class="ico ico-sm" aria-hidden="true"><use href="#i-eyeoff"/></svg><span>The public leaderboard shows only the name you choose, your rank and your return. Your balance, email and MT5 login are never published.</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="https://winprofx.com/assets/logo-DMyaJWmi.png" alt="WinProFX" width="113" height="46" />
+        <p>Trading competitions built for the WinProFX community. Compete, climb the leaderboard and win prizes.</p>
+        <!-- TODO: replace with your real regulatory details -->
+        <p class="reg">WinProFX is a trading name of [Company Name Ltd], authorised and regulated by [Regulator] under licence no. [XXXXXX].</p>
+      </div>
+      <div class="foot-col">
+        <h4>Competition</h4>
+        <a href="#how-it-works">How it works</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#prizes">Prizes</a>
+        <a href="#rules">Rules</a>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <a href="#">Competition T&amp;Cs</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Risk Disclosure</a>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 WinProFX. All rights reserved.</span><span>Competition participation is subject to eligibility, competition rules and applicable local laws or regulations.</span></div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card">
+    <button class="modal-x" id="modalClose" aria-label="Close">×</button>
+    <h3>Join the competition</h3>
+    <p class="muted">Enter the email on your WinProFX account. We'll send a one-time code.</p>
+    <input type="email" placeholder="you@example.com" />
+    <button class="btn btn-primary full">Send code</button>
+  </div>
+</div>
+
+<script src="app.js?v=3"></script>
+</body>
+</html>
